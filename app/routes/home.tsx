@@ -114,11 +114,12 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-gray-100">
-      <header className="bg-white shadow-sm py-4 px-4">
-        <h1 className="text-xl font-bold text-gray-800 text-center">
-          PDF サイン
-        </h1>
-      </header>
+      <div className="max-w-md mx-auto">
+        <header className="bg-white shadow-sm py-4 px-4">
+          <h1 className="text-xl font-bold text-gray-800 text-center">
+            PDF サイン
+          </h1>
+        </header>
 
       {isLoading ? (
         <div className="flex items-center justify-center h-64">
@@ -172,13 +173,9 @@ export default function Home() {
             {isProcessing ? "処理中..." : "ダウンロード"}
           </button>
 
-          {!canDownload && (
-            <p className="text-center text-xs text-gray-500">
-              名前またはハンコを描いてください
-            </p>
-          )}
         </div>
       )}
+      </div>
     </div>
   );
 }
