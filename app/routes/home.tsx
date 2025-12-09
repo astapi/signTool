@@ -136,7 +136,7 @@ export default function Home() {
             </p>
             <SignatureCanvas
               width={320}
-              height={80}
+              height={120}
               strokeColor="#000"
               onSignatureChange={setNameSignatureDataUrl}
             />
@@ -154,8 +154,8 @@ export default function Home() {
             </p>
             <div className="flex justify-center">
               <SignatureCanvas
-                width={120}
-                height={120}
+                width={200}
+                height={200}
                 strokeColor="#c00"
                 onSignatureChange={setStampSignatureDataUrl}
               />
